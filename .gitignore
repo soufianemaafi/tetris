@@ -1,0 +1,68 @@
+# === Android Studio / Gradle ===
+
+# Gradle cache
+/.gradle/
+
+# Build output
+**/build/
+*/build/
+
+# Keep the Gradle wrapper jar tracked
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration file (sdk path, etc.)
+/local.properties
+
+# IntelliJ / Android Studio
+/.idea/
+*.iml
+
+# User-specific IntelliJ files (workspace, tasks, etc.)
+.idea/*workspace.xml
+.idea/*tasks.xml
+.idea/dictionaries/
+
+# Keystore files (do not commit)
+*.jks
+*.keystore
+key.properties
+
+# Android captures and outputs
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Native debug files
+*.hprof
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor directories and files
+.vscode/
+
+# Optional: environment / secret files
+.env
+
+# Flutter (if present)
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+
+# Misc
+*.orig
+
+# Android Studio profiler recordings
+*.trace
+
+# End of .gitignore
